@@ -1,0 +1,220 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-trail px-5 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-[#96552a];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/20;
+  }
+
+  .input {
+    @apply mt-1 w-full rounded-md border border-black/10 bg-white px-3 py-2 text-sm outline-none transition focus:border-forest-700 focus:ring-2 focus:ring-forest-100;
+  }
+
+  .filter-label {
+    @apply text-xs font-medium uppercase tracking-[0.08em] text-stoneInk/45;
+  }
+
+  .section-kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.16em] text-trail;
+  }
+
+  .section-title {
+    @apply mt-2 font-serif text-3xl text-stoneInk sm:text-4xl;
+  }
+}
+
+.leaflet-container {
+  font-family: inherit;
+  background: #e4ecdf;
+}
+
+.home-map .leaflet-tile {
+  filter: invert(1) hue-rotate(155deg) saturate(0.55) brightness(0.58) contrast(1.08);
+}
+
+.home-map .leaflet-control-attribution {
+  background: rgba(7, 16, 12, 0.72);
+  color: rgba(247, 243, 234, 0.52);
+}
+
+.home-map .leaflet-control-attribution a {
+  color: rgba(240, 179, 94, 0.82);
+}
+
+.home-map .leaflet-tooltip {
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 8px;
+  background: rgba(16, 24, 18, 0.92);
+  color: #f7f3ea;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.32);
+}
+
+.cesium-mountain-map .cesium-widget,
+.cesium-mountain-map .cesium-widget canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.cesium-mountain-map .cesium-widget-credits {
+  right: 10px;
+  bottom: 8px;
+  left: auto;
+  border-radius: 999px;
+  background: rgba(7, 16, 12, 0.68);
+  padding: 3px 8px;
+  color: rgba(247, 243, 234, 0.52);
+  backdrop-filter: blur(8px);
+}
+
+.cesium-mountain-map .cesium-widget-credits a,
+.cesium-mountain-map .cesium-credit-text {
+  color: rgba(240, 179, 94, 0.78);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+}
+
+.leaflet-popup-content {
+  margin: 14px;
+}
+
+.map-marker {
+  display: block;
+  width: 18px;
+  height: 18px;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  background: #b36b35;
+  box-shadow: 0 8px 18px rgba(32, 35, 31, 0.35);
+}
+
+.home-mountain-marker {
+  position: relative;
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  transition: transform 180ms ease, filter 180ms ease;
+}
+
+.home-mountain-marker::before {
+  position: absolute;
+  inset: 3px;
+  content: "";
+  border-radius: 999px;
+  background: rgba(240, 179, 94, 0.18);
+  animation: marker-pulse 2.4s ease-out infinite;
+}
+
+.home-mountain-marker span {
+  position: relative;
+  display: block;
+  width: 18px;
+  height: 18px;
+  clip-path: polygon(50% 0, 100% 88%, 50% 68%, 0 88%);
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  background: #b36b35;
+  box-shadow: 0 0 16px rgba(179, 107, 53, 0.72), 0 10px 24px rgba(0, 0, 0, 0.32);
+}
+
+.home-mountain-marker:hover,
+.home-mountain-marker.is-selected {
+  transform: scale(1.22);
+  filter: brightness(1.16);
+}
+
+.home-mountain-marker.is-selected::before {
+  inset: -2px;
+  background: rgba(240, 179, 94, 0.28);
+}
+
+.home-mountain-marker.is-selected span {
+  background: #f0b35e;
+  box-shadow: 0 0 24px rgba(240, 179, 94, 0.9), 0 14px 34px rgba(0, 0, 0, 0.38);
+}
+
+.marker-snow span {
+  background: #dbeafe;
+  box-shadow: 0 0 18px rgba(147, 197, 253, 0.72), 0 10px 24px rgba(0, 0, 0, 0.32);
+}
+
+.marker-wuyue span {
+  background: #f0b35e;
+}
+
+.marker-buddhist span {
+  background: #d7a456;
+}
+
+.marker-taoist span {
+  background: #63a66f;
+}
+
+.marker-culture span {
+  background: #c8b88f;
+}
+
+@keyframes marker-pulse {
+  0% {
+    transform: scale(0.58);
+    opacity: 0.72;
+  }
+
+  70% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+
+  100% {
+    transform: scale(1.35);
+    opacity: 0;
+  }
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(240, 179, 94, 0.55) rgba(255, 255, 255, 0.08);
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  background: rgba(240, 179, 94, 0.55);
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

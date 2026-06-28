@@ -1,0 +1,1098 @@
+[
+  {
+    "id": "taishan",
+    "name": "泰山",
+    "alias": [
+      "岱山",
+      "东岳"
+    ],
+    "province": "山东省",
+    "city": "泰安市",
+    "location": {
+      "lat": 36.2516,
+      "lng": 117.1009
+    },
+    "altitude": 1545,
+    "type": [
+      "五岳",
+      "文化名山",
+      "世界遗产"
+    ],
+    "difficulty": "中等",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "春季",
+      "秋季"
+    ],
+    "recommendation": 98,
+    "hiking": {
+      "mainRoute": "红门 - 中天门 - 南天门 - 玉皇顶",
+      "distanceKm": 9.5,
+      "elevationGainM": 1300,
+      "durationHours": "4-6小时",
+      "startPoint": "红门",
+      "endPoint": "玉皇顶",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": false,
+      "supplyPoints": [
+        "中天门",
+        "南天门"
+      ],
+      "riskTips": [
+        "台阶较多",
+        "雨雪天气注意防滑",
+        "夜爬注意保暖"
+      ],
+      "gearTips": [
+        "登山鞋",
+        "冲锋衣",
+        "头灯",
+        "足够饮水"
+      ]
+    },
+    "culture": {
+      "summary": "泰山自古被视为五岳之首，是帝王封禅、文人登临的重要名山。",
+      "stories": [
+        "秦始皇、汉武帝等多位帝王曾在泰山举行封禅大典。"
+      ],
+      "poems": [
+        {
+          "title": "望岳",
+          "author": "杜甫",
+          "dynasty": "唐",
+          "content": "岱宗夫如何？齐鲁青未了。会当凌绝顶，一览众山小。",
+          "background": "杜甫青年时期游历齐赵时所作，表达了登临泰山的壮阔胸怀。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "秦始皇",
+          "relation": "曾登泰山封禅"
+        },
+        {
+          "name": "杜甫",
+          "relation": "写下《望岳》"
+        }
+      ],
+      "allusions": [
+        "泰山封禅",
+        "稳如泰山",
+        "重于泰山"
+      ],
+      "significance": "封禅文化、儒家秩序与士人登临传统的象征。"
+    },
+    "description": "泰山是中国最具象征意义的山之一，既适合徒步登山，也适合了解中国传统山岳文化。",
+    "coverImage": "/images/mountains/taishan.jpg",
+    "tags": [
+      "五岳之首",
+      "封禅文化",
+      "诗词名山",
+      "适合新手"
+    ],
+    "camera": {
+      "height": 12000,
+      "pitch": -45,
+      "heading": -12,
+      "range": 9600
+    },
+    "marker": {
+      "glow": true,
+      "size": "small",
+      "colorLevel": "cultural"
+    }
+  },
+  {
+    "id": "huashan",
+    "name": "华山",
+    "alias": [
+      "西岳",
+      "太华山"
+    ],
+    "province": "陕西省",
+    "city": "渭南市",
+    "location": {
+      "lat": 34.4833,
+      "lng": 110.0833
+    },
+    "altitude": 2154,
+    "type": [
+      "五岳",
+      "险峰",
+      "道教名山"
+    ],
+    "difficulty": "困难",
+    "suitableForBeginners": false,
+    "recommendedSeason": [
+      "春季",
+      "秋季"
+    ],
+    "recommendation": 95,
+    "hiking": {
+      "mainRoute": "玉泉院 - 北峰 - 金锁关 - 东峰 - 南峰",
+      "distanceKm": 13.2,
+      "elevationGainM": 1700,
+      "durationHours": "7-10小时",
+      "startPoint": "玉泉院",
+      "endPoint": "南峰",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": true,
+      "supplyPoints": [
+        "北峰",
+        "金锁关",
+        "东峰"
+      ],
+      "riskTips": [
+        "路段陡峭",
+        "旺季拥堵",
+        "恐高者谨慎选择长空栈道"
+      ],
+      "gearTips": [
+        "防滑登山鞋",
+        "手套",
+        "轻量背包",
+        "雨具"
+      ]
+    },
+    "culture": {
+      "summary": "华山以奇险闻名，兼具道教洞天、剑侠叙事与金庸武侠想象。",
+      "stories": [
+        "陈抟老祖隐居华山的传说流传甚广。",
+        "民间有沉香劈山救母的故事。"
+      ],
+      "poems": [
+        {
+          "title": "华山",
+          "author": "寇准",
+          "dynasty": "宋",
+          "content": "只有天在上，更无山与齐。举头红日近，回首白云低。",
+          "background": "以童稚视角写出华山高峻逼天的气势。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "陈抟",
+          "relation": "传说曾隐居华山修道"
+        },
+        {
+          "name": "寇准",
+          "relation": "留下咏华山名篇"
+        }
+      ],
+      "allusions": [
+        "华山论剑",
+        "劈山救母"
+      ],
+      "significance": "道教文化、险峰审美与武侠文学意象高度叠合。"
+    },
+    "description": "华山路线强度高、景观张力足，是中国山岳徒步中最具辨识度的险峰体验。",
+    "coverImage": "/images/mountains/huashan.jpg",
+    "tags": [
+      "奇险天下",
+      "道教洞天",
+      "高强度路线"
+    ],
+    "camera": {
+      "height": 15078,
+      "pitch": -45,
+      "heading": -12,
+      "range": 12062
+    },
+    "marker": {
+      "glow": true,
+      "size": "medium",
+      "colorLevel": "normal"
+    }
+  },
+  {
+    "id": "huangshan",
+    "name": "黄山",
+    "alias": [
+      "黟山"
+    ],
+    "province": "安徽省",
+    "city": "黄山市",
+    "location": {
+      "lat": 30.1325,
+      "lng": 118.1653
+    },
+    "altitude": 1864,
+    "type": [
+      "文化名山",
+      "世界遗产",
+      "徒步路线"
+    ],
+    "difficulty": "中等",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "春季",
+      "秋季",
+      "冬季"
+    ],
+    "recommendation": 99,
+    "hiking": {
+      "mainRoute": "云谷寺 - 始信峰 - 光明顶 - 西海大峡谷 - 慈光阁",
+      "distanceKm": 16.8,
+      "elevationGainM": 1200,
+      "durationHours": "1-2天",
+      "startPoint": "云谷寺",
+      "endPoint": "慈光阁",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": true,
+      "supplyPoints": [
+        "白鹅岭",
+        "北海",
+        "光明顶"
+      ],
+      "riskTips": [
+        "峡谷台阶密集",
+        "冬季结冰",
+        "雷雨天气需避开高点"
+      ],
+      "gearTips": [
+        "保暖层",
+        "登山杖",
+        "防水外套",
+        "护膝"
+      ]
+    },
+    "culture": {
+      "summary": "黄山以奇松、怪石、云海、温泉闻名，对中国山水画和旅行审美影响深远。",
+      "stories": [
+        "徐霞客两登黄山，留下“五岳归来不看山，黄山归来不看岳”的后世名句。"
+      ],
+      "poems": [
+        {
+          "title": "游黄山白岳不果",
+          "author": "汤显祖",
+          "dynasty": "明",
+          "content": "欲识金银气，多从黄白游。一生痴绝处，无梦到徽州。",
+          "background": "从徽州山水与人文气韵写出黄山所在地域的文化吸引力。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "徐霞客",
+          "relation": "两次游历黄山并记述山水奇观"
+        },
+        {
+          "name": "石涛",
+          "relation": "黄山经验影响其山水画表达"
+        }
+      ],
+      "allusions": [
+        "黄山四绝",
+        "梦笔生花"
+      ],
+      "significance": "明清旅行文化、山水画传统与徽州人文的重要现场。"
+    },
+    "description": "黄山兼具成熟步道、山岳景观和深厚人文，是最适合初次系统体验中国名山的目的地之一。",
+    "coverImage": "/images/mountains/huangshan.jpg",
+    "tags": [
+      "云海",
+      "奇松",
+      "世界遗产",
+      "摄影友好"
+    ],
+    "camera": {
+      "height": 13048,
+      "pitch": -45,
+      "heading": -12,
+      "range": 10438
+    },
+    "marker": {
+      "glow": true,
+      "size": "small",
+      "colorLevel": "cultural"
+    }
+  },
+  {
+    "id": "emeishan",
+    "name": "峨眉山",
+    "alias": [
+      "大光明山"
+    ],
+    "province": "四川省",
+    "city": "乐山市",
+    "location": {
+      "lat": 29.5206,
+      "lng": 103.3369
+    },
+    "altitude": 3099,
+    "type": [
+      "佛教名山",
+      "世界遗产",
+      "徒步路线"
+    ],
+    "difficulty": "困难",
+    "suitableForBeginners": false,
+    "recommendedSeason": [
+      "春季",
+      "秋季"
+    ],
+    "recommendation": 93,
+    "hiking": {
+      "mainRoute": "报国寺 - 清音阁 - 洪椿坪 - 洗象池 - 金顶",
+      "distanceKm": 45,
+      "elevationGainM": 2600,
+      "durationHours": "2-3天",
+      "startPoint": "报国寺",
+      "endPoint": "金顶",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": false,
+      "supplyPoints": [
+        "清音阁",
+        "洪椿坪",
+        "雷洞坪"
+      ],
+      "riskTips": [
+        "长距离连续台阶",
+        "高海拔温差大",
+        "注意野生动物与食物管理"
+      ],
+      "gearTips": [
+        "登山杖",
+        "速干衣物",
+        "保暖外套",
+        "雨披"
+      ]
+    },
+    "culture": {
+      "summary": "峨眉山是普贤菩萨道场，佛教寺院、云海日出与川西山地生态共同构成其气质。",
+      "stories": [
+        "峨眉金顶十方普贤像成为当代朝圣与旅行的重要地标。"
+      ],
+      "poems": [
+        {
+          "title": "峨眉山月歌",
+          "author": "李白",
+          "dynasty": "唐",
+          "content": "峨眉山月半轮秋，影入平羌江水流。",
+          "background": "李白早年离蜀途中所作，峨眉月色成为乡土记忆的象征。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "李白",
+          "relation": "以峨眉山月入诗"
+        },
+        {
+          "name": "普贤菩萨",
+          "relation": "峨眉山为其道场"
+        }
+      ],
+      "allusions": [
+        "普贤道场",
+        "峨眉山月"
+      ],
+      "significance": "佛教名山、巴蜀文学记忆与山地生态复合景观。"
+    },
+    "description": "峨眉山适合有体力储备的徒步者，用两三天从低山寺院走到金顶云海。",
+    "coverImage": "/images/mountains/emeishan.jpg",
+    "tags": [
+      "佛教名山",
+      "长线徒步",
+      "云海日出"
+    ],
+    "camera": {
+      "height": 21693,
+      "pitch": -45,
+      "heading": 18,
+      "range": 17354
+    },
+    "marker": {
+      "glow": true,
+      "size": "medium",
+      "colorLevel": "normal"
+    }
+  },
+  {
+    "id": "wutaishan",
+    "name": "五台山",
+    "alias": [
+      "清凉山"
+    ],
+    "province": "山西省",
+    "city": "忻州市",
+    "location": {
+      "lat": 39.0087,
+      "lng": 113.5969
+    },
+    "altitude": 3061,
+    "type": [
+      "佛教名山",
+      "世界遗产",
+      "高山草甸"
+    ],
+    "difficulty": "困难",
+    "suitableForBeginners": false,
+    "recommendedSeason": [
+      "夏季",
+      "秋季"
+    ],
+    "recommendation": 91,
+    "hiking": {
+      "mainRoute": "东台 - 北台 - 中台 - 西台 - 南台",
+      "distanceKm": 50,
+      "elevationGainM": 2100,
+      "durationHours": "2-3天",
+      "startPoint": "鸿门岩",
+      "endPoint": "佛母洞或台怀镇",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": false,
+      "supplyPoints": [
+        "各台顶寺院",
+        "狮子窝"
+      ],
+      "riskTips": [
+        "台顶风大",
+        "天气变化快",
+        "夜间低温明显"
+      ],
+      "gearTips": [
+        "防风外套",
+        "保暖层",
+        "头灯",
+        "离线地图"
+      ]
+    },
+    "culture": {
+      "summary": "五台山是文殊菩萨道场，寺院群与朝台路线共同构成中国北方佛教圣地景观。",
+      "stories": [
+        "历代僧侣与信众沿五座台顶朝拜，形成独特的“大朝台”传统。"
+      ],
+      "poems": [
+        {
+          "title": "清凉山赞",
+          "author": "释氏偈颂",
+          "dynasty": "唐宋以后",
+          "content": "清凉境界，文殊道场。",
+          "background": "五台山常以清凉世界意象出现于佛教文本和朝山传统中。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "文殊菩萨",
+          "relation": "五台山为其道场"
+        },
+        {
+          "name": "顺治帝",
+          "relation": "民间传说与五台山出家故事相关"
+        }
+      ],
+      "allusions": [
+        "大朝台",
+        "清凉世界"
+      ],
+      "significance": "汉传佛教圣地、北方高山朝圣路线代表。"
+    },
+    "description": "五台山大朝台既是徒步长线，也是宗教朝圣路线，对天气和体能要求较高。",
+    "coverImage": "/images/mountains/wutaishan.jpg",
+    "tags": [
+      "大朝台",
+      "佛教圣地",
+      "高山草甸"
+    ],
+    "camera": {
+      "height": 21427,
+      "pitch": -45,
+      "heading": -12,
+      "range": 17142
+    },
+    "marker": {
+      "glow": true,
+      "size": "medium",
+      "colorLevel": "normal"
+    }
+  },
+  {
+    "id": "wudangshan",
+    "name": "武当山",
+    "alias": [
+      "太和山"
+    ],
+    "province": "湖北省",
+    "city": "十堰市",
+    "location": {
+      "lat": 32.4001,
+      "lng": 111.0064
+    },
+    "altitude": 1612,
+    "type": [
+      "道教名山",
+      "世界遗产",
+      "文化名山"
+    ],
+    "difficulty": "中等",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "春季",
+      "秋季"
+    ],
+    "recommendation": 90,
+    "hiking": {
+      "mainRoute": "太子坡 - 紫霄宫 - 南岩宫 - 金顶",
+      "distanceKm": 12.5,
+      "elevationGainM": 950,
+      "durationHours": "5-7小时",
+      "startPoint": "太子坡",
+      "endPoint": "金顶",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": false,
+      "supplyPoints": [
+        "紫霄宫",
+        "南岩宫"
+      ],
+      "riskTips": [
+        "台阶湿滑",
+        "雨雾天气能见度低"
+      ],
+      "gearTips": [
+        "舒适徒步鞋",
+        "轻薄雨衣",
+        "补水用品"
+      ]
+    },
+    "culture": {
+      "summary": "武当山是道教名山，明代皇家建筑群沿山势展开，形成山岳与宫观一体的景观。",
+      "stories": [
+        "明成祖大规模营建武当宫观，使其成为皇家道教圣地。"
+      ],
+      "poems": [
+        {
+          "title": "登武当",
+          "author": "明代游记诗文",
+          "dynasty": "明",
+          "content": "万山来朝处，一径入云端。",
+          "background": "武当常以群峰拱卫、宫观入云的形象出现在游记中。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "张三丰",
+          "relation": "传说与武当内家拳、道教修炼相关"
+        },
+        {
+          "name": "明成祖",
+          "relation": "敕建武当山皇家宫观"
+        }
+      ],
+      "allusions": [
+        "真武信仰",
+        "武当内家拳"
+      ],
+      "significance": "道教建筑、皇家仪式与武术文化的复合遗产。"
+    },
+    "description": "武当山的魅力在于山路、宫观与云雾层层展开，强度适中，文化密度高。",
+    "coverImage": "/images/mountains/wudangshan.jpg",
+    "tags": [
+      "道教圣地",
+      "古建筑群",
+      "适合新手"
+    ],
+    "camera": {
+      "height": 12000,
+      "pitch": -45,
+      "heading": -12,
+      "range": 9600
+    },
+    "marker": {
+      "glow": true,
+      "size": "small",
+      "colorLevel": "cultural"
+    }
+  },
+  {
+    "id": "lushan",
+    "name": "庐山",
+    "alias": [
+      "匡庐"
+    ],
+    "province": "江西省",
+    "city": "九江市",
+    "location": {
+      "lat": 29.5762,
+      "lng": 115.9731
+    },
+    "altitude": 1474,
+    "type": [
+      "文化名山",
+      "世界遗产",
+      "城市周边山"
+    ],
+    "difficulty": "轻松",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "夏季",
+      "秋季"
+    ],
+    "recommendation": 92,
+    "hiking": {
+      "mainRoute": "牯岭镇 - 如琴湖 - 花径 - 锦绣谷 - 仙人洞",
+      "distanceKm": 8.2,
+      "elevationGainM": 420,
+      "durationHours": "3-5小时",
+      "startPoint": "牯岭镇",
+      "endPoint": "仙人洞",
+      "isLoop": true,
+      "ticketRequired": true,
+      "reservationRequired": false,
+      "supplyPoints": [
+        "牯岭镇",
+        "花径"
+      ],
+      "riskTips": [
+        "雨雾天气路面湿滑",
+        "旺季交通拥堵"
+      ],
+      "gearTips": [
+        "轻便徒步鞋",
+        "雨具",
+        "薄外套"
+      ]
+    },
+    "culture": {
+      "summary": "庐山是中国诗文、宗教、近现代别墅文化高度叠加的山岳。",
+      "stories": [
+        "白居易曾筑草堂于庐山，东林寺与净土宗传统也使庐山具有宗教意义。"
+      ],
+      "poems": [
+        {
+          "title": "题西林壁",
+          "author": "苏轼",
+          "dynasty": "宋",
+          "content": "横看成岭侧成峰，远近高低各不同。不识庐山真面目，只缘身在此山中。",
+          "background": "苏轼游庐山时所作，成为观察视角与人生认知的经典隐喻。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "苏轼",
+          "relation": "写下《题西林壁》"
+        },
+        {
+          "name": "白居易",
+          "relation": "曾在庐山筑草堂"
+        }
+      ],
+      "allusions": [
+        "庐山真面目",
+        "虎溪三笑"
+      ],
+      "significance": "诗词名山、避暑文化与近现代历史现场。"
+    },
+    "description": "庐山路线舒缓、交通便利，适合把徒步、避暑和诗文现场串成一次旅行。",
+    "coverImage": "/images/mountains/lushan.jpg",
+    "tags": [
+      "诗词名山",
+      "避暑",
+      "轻徒步",
+      "适合新手"
+    ],
+    "camera": {
+      "height": 12000,
+      "pitch": -45,
+      "heading": -12,
+      "range": 9600
+    },
+    "marker": {
+      "glow": true,
+      "size": "small",
+      "colorLevel": "cultural"
+    }
+  },
+  {
+    "id": "yulongxueshan",
+    "name": "玉龙雪山",
+    "alias": [
+      "欧鲁"
+    ],
+    "province": "云南省",
+    "city": "丽江市",
+    "location": {
+      "lat": 27.1004,
+      "lng": 100.1761
+    },
+    "altitude": 5596,
+    "type": [
+      "雪山",
+      "高海拔",
+      "徒步路线"
+    ],
+    "difficulty": "困难",
+    "suitableForBeginners": false,
+    "recommendedSeason": [
+      "春季",
+      "秋季",
+      "冬季"
+    ],
+    "recommendation": 89,
+    "hiking": {
+      "mainRoute": "甘海子 - 云杉坪 - 蓝月谷 - 牦牛坪",
+      "distanceKm": 11.6,
+      "elevationGainM": 720,
+      "durationHours": "4-6小时",
+      "startPoint": "甘海子",
+      "endPoint": "牦牛坪",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": true,
+      "supplyPoints": [
+        "甘海子",
+        "景区服务点"
+      ],
+      "riskTips": [
+        "高海拔反应",
+        "紫外线强",
+        "天气突变"
+      ],
+      "gearTips": [
+        "防晒用品",
+        "保暖外套",
+        "墨镜",
+        "缓慢行进"
+      ]
+    },
+    "culture": {
+      "summary": "玉龙雪山是纳西族神山，雪峰、冰川与东巴文化构成丽江山地文化核心。",
+      "stories": [
+        "在纳西族传统中，玉龙雪山被视为保护神“三朵”的化身所在。"
+      ],
+      "poems": [
+        {
+          "title": "雪山即景",
+          "author": "地方游记",
+          "dynasty": "近现代",
+          "content": "一峰晴雪照古城，万壑松风入丽江。",
+          "background": "现代旅行书写中常以雪山与丽江古城相互映照。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "洛克",
+          "relation": "曾在滇西北考察，推动外界认识纳西文化与横断山地"
+        }
+      ],
+      "allusions": [
+        "纳西神山",
+        "东巴文化"
+      ],
+      "significance": "民族文化、雪山景观与高海拔旅行体验的结合。"
+    },
+    "description": "玉龙雪山更适合高原适应良好的旅行者，徒步不只看雪峰，也是在接近纳西文化现场。",
+    "coverImage": "/images/mountains/yulongxueshan.jpg",
+    "tags": [
+      "雪山",
+      "高海拔",
+      "纳西文化"
+    ],
+    "camera": {
+      "height": 39172,
+      "pitch": -50,
+      "heading": 18,
+      "range": 31338
+    },
+    "marker": {
+      "glow": true,
+      "size": "large",
+      "colorLevel": "snow"
+    }
+  },
+  {
+    "id": "siguniangshan",
+    "name": "四姑娘山",
+    "alias": [
+      "蜀山之后"
+    ],
+    "province": "四川省",
+    "city": "阿坝藏族羌族自治州",
+    "location": {
+      "lat": 31.1176,
+      "lng": 102.9017
+    },
+    "altitude": 6250,
+    "type": [
+      "雪山",
+      "徒步路线",
+      "高山草甸"
+    ],
+    "difficulty": "中等",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "夏季",
+      "秋季"
+    ],
+    "recommendation": 94,
+    "hiking": {
+      "mainRoute": "长坪沟口 - 枯树滩 - 木骡子",
+      "distanceKm": 22,
+      "elevationGainM": 650,
+      "durationHours": "6-8小时",
+      "startPoint": "长坪沟口",
+      "endPoint": "木骡子",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": true,
+      "supplyPoints": [
+        "沟口服务点",
+        "沿线驿站"
+      ],
+      "riskTips": [
+        "高海拔反应",
+        "午后天气变化",
+        "注意保暖"
+      ],
+      "gearTips": [
+        "防水徒步鞋",
+        "冲锋衣",
+        "登山杖",
+        "能量补给"
+      ]
+    },
+    "culture": {
+      "summary": "四姑娘山在嘉绒藏区文化与现代户外圈中都具有重要位置，是雪山徒步入门代表。",
+      "stories": [
+        "当地传说四座雪峰由四位姑娘化成，守护这一片峡谷与牧场。"
+      ],
+      "poems": [
+        {
+          "title": "长坪沟行",
+          "author": "现代户外笔记",
+          "dynasty": "当代",
+          "content": "雪线悬天外，松风过木骡。",
+          "background": "以现代徒步者视角记录长坪沟雪峰与森林的层次。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "嘉绒藏族先民",
+          "relation": "长期在山谷、牧场与雪山之间生活并形成地方传说"
+        }
+      ],
+      "allusions": [
+        "四峰传说",
+        "蜀山之后"
+      ],
+      "significance": "藏羌走廊山地文化与现代户外旅行的重要目的地。"
+    },
+    "description": "四姑娘山长坪沟适合想接触雪山徒步的人，景观完整，难度相对可控。",
+    "coverImage": "/images/mountains/siguniangshan.jpg",
+    "tags": [
+      "雪山入门",
+      "长坪沟",
+      "高山草甸",
+      "适合新手"
+    ],
+    "camera": {
+      "height": 43750,
+      "pitch": -50,
+      "heading": 18,
+      "range": 35000
+    },
+    "marker": {
+      "glow": true,
+      "size": "large",
+      "colorLevel": "snow"
+    }
+  },
+  {
+    "id": "changbaishan",
+    "name": "长白山",
+    "alias": [
+      "不咸山",
+      "白头山"
+    ],
+    "province": "吉林省",
+    "city": "延边朝鲜族自治州",
+    "location": {
+      "lat": 42.0061,
+      "lng": 128.055
+    },
+    "altitude": 2749,
+    "type": [
+      "雪山",
+      "火山地貌",
+      "徒步路线",
+      "文化名山"
+    ],
+    "difficulty": "中等",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "夏季",
+      "秋季",
+      "冬季"
+    ],
+    "recommendation": 88,
+    "hiking": {
+      "mainRoute": "北坡山门 - 天池观景台 - 长白瀑布 - 绿渊潭",
+      "distanceKm": 10.5,
+      "elevationGainM": 680,
+      "durationHours": "4-6小时",
+      "startPoint": "北坡山门",
+      "endPoint": "绿渊潭",
+      "isLoop": false,
+      "ticketRequired": true,
+      "reservationRequired": true,
+      "supplyPoints": [
+        "北坡游客中心",
+        "瀑布服务点"
+      ],
+      "riskTips": [
+        "天池天气变化快",
+        "冬季风寒强",
+        "部分路段可能因天气关闭"
+      ],
+      "gearTips": [
+        "防风外套",
+        "保暖层",
+        "防滑鞋",
+        "墨镜"
+      ]
+    },
+    "culture": {
+      "summary": "长白山是东北亚重要神山与火山地貌代表，天池、温泉、瀑布和林海共同构成强烈的边地山岳气质。",
+      "stories": [
+        "清代将长白山视为发祥圣地，围绕祭祀、封禁与山林资源形成独特历史叙事。"
+      ],
+      "poems": [
+        {
+          "title": "长白山",
+          "author": "地方山水诗",
+          "dynasty": "近现代",
+          "content": "一池天上水，万壑雪中松。",
+          "background": "以天池和林海雪原概括长白山最具辨识度的景观。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "清代帝王",
+          "relation": "将长白山纳入发祥地与祭祀叙事"
+        }
+      ],
+      "allusions": [
+        "长白天池",
+        "东北神山",
+        "林海雪原"
+      ],
+      "significance": "火山地貌、东北边地历史与民族文化记忆交汇的山岳。"
+    },
+    "description": "长白山把火山、天池、瀑布和森林浓缩在一条高辨识度路线里，是东北山岳旅行的代表。",
+    "coverImage": "/images/mountains/changbaishan.jpg",
+    "tags": [
+      "长白天池",
+      "火山地貌",
+      "东北神山",
+      "适合新手"
+    ],
+    "camera": {
+      "height": 19243,
+      "pitch": -45,
+      "heading": -12,
+      "range": 15394
+    },
+    "marker": {
+      "glow": true,
+      "size": "medium",
+      "colorLevel": "snow"
+    }
+  },
+  {
+    "id": "xiangshan",
+    "name": "香山",
+    "alias": [
+      "静宜园"
+    ],
+    "province": "北京市",
+    "city": "北京市",
+    "location": {
+      "lat": 39.9967,
+      "lng": 116.1882
+    },
+    "altitude": 575,
+    "type": [
+      "城市周边山",
+      "文化名山",
+      "徒步路线"
+    ],
+    "difficulty": "轻松",
+    "suitableForBeginners": true,
+    "recommendedSeason": [
+      "秋季"
+    ],
+    "recommendation": 84,
+    "hiking": {
+      "mainRoute": "东门 - 翠微亭 - 香炉峰 - 眼镜湖",
+      "distanceKm": 6.4,
+      "elevationGainM": 430,
+      "durationHours": "2-4小时",
+      "startPoint": "香山东门",
+      "endPoint": "眼镜湖",
+      "isLoop": true,
+      "ticketRequired": true,
+      "reservationRequired": false,
+      "supplyPoints": [
+        "景区入口",
+        "山顶服务点"
+      ],
+      "riskTips": [
+        "秋季人流密集",
+        "台阶路线注意膝盖压力"
+      ],
+      "gearTips": [
+        "轻便运动鞋",
+        "少量饮水",
+        "防晒帽"
+      ]
+    },
+    "culture": {
+      "summary": "香山是北京西山文化的重要节点，皇家园林、红叶景观与近现代历史记忆交织。",
+      "stories": [
+        "清代静宜园为三山五园之一，香山也因秋日红叶成为北京城市记忆。"
+      ],
+      "poems": [
+        {
+          "title": "西山红叶",
+          "author": "京华游记",
+          "dynasty": "近现代",
+          "content": "霜染西山色，城边一径秋。",
+          "background": "香山红叶常被视为北京秋天的代表性意象。"
+        }
+      ],
+      "figures": [
+        {
+          "name": "乾隆帝",
+          "relation": "营建并题咏静宜园"
+        }
+      ],
+      "allusions": [
+        "香山红叶",
+        "静宜园"
+      ],
+      "significance": "城市周边徒步、皇家园林与北京秋色文化代表。"
+    },
+    "description": "香山是城市周边轻徒步样本，适合半日登高、看红叶，也适合作为新手路线。",
+    "coverImage": "/images/mountains/xiangshan.jpg",
+    "tags": [
+      "北京周边",
+      "红叶",
+      "半日徒步",
+      "适合新手"
+    ],
+    "camera": {
+      "height": 12000,
+      "pitch": -45,
+      "heading": -12,
+      "range": 9600
+    },
+    "marker": {
+      "glow": true,
+      "size": "small",
+      "colorLevel": "cultural"
+    }
+  }
+]
